@@ -17,8 +17,27 @@ To create and display a **DataFrame** using the **Pandas** library in Python fro
 ---
 
 ## 💻 Program
-Add code here
+import pandas as pd
+import numpy as np
+
+exam_data = {
+    'name': ['Anu', 'Bala', 'Kumar', 'Ravi'],
+    'score': [12.5, 9, 16.5, np.nan],
+    'attempts': [1, 3, 2, 3],
+    'qualify': ['yes', 'no', 'yes', 'no']
+}
+
+labels = ['a', 'b', 'c', 'd']
+
+df = pd.DataFrame(exam_data, index=labels)
+
+print(df)
 
 ## Output
-
+    name  score  attempts qualify
+a    Anu   12.5         1     yes
+b   Bala    9.0         3      no
+c  Kumar   16.5         2     yes
+d   Ravi    NaN         3      no
 ## Result
+a **DataFrame** using the **Pandas** library in Python from a given dictionary, and apply specific index labels to the rows has been successfully executed.
